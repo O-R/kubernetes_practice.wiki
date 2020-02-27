@@ -1,4 +1,4 @@
-1. [关于K8S相关认证的说明(99%)](关于K8S相关认证的说明.md)
+1. [关于K8S相关认证的说明(99%)](https://raw.githubusercontent.com/O-R/kubernetes_practice/master/%E5%85%B3%E4%BA%8EK8S%E7%9B%B8%E5%85%B3%E8%AE%A4%E8%AF%81%E7%9A%84%E8%AF%B4%E6%98%8E.md)
 1. [集群部署和配置(50%)](集群部署和配置.md)
 1. [核心概念(99%)](核心概念.md)
 1. [应用生命周期管理(50%)](应用生命周期管理.md)
